@@ -4,7 +4,13 @@ Write code with no comments. Names, types, and small functions carry the meaning
 
 - The only comments allowed are directives a tool reads: shebangs, `// @ts-expect-error`, `eslint-disable`, `# shellcheck disable`, and the like.
 - When you rewrite a line that has a comment, drop the comment. Leave comments in code you aren't changing.
-- Put explanations for the reader in the commit message or PR body.
+
+# Explaining decisions
+
+Explain a decision in the commit message, the PR body, or your reply in chat. Those are the only places.
+
+- Create a Markdown file only when Javi asks for that file. Notes, plans, summaries, decision records, and changelogs you write for yourself or to justify a choice stay out of the repo and out of the filesystem.
+- Edit an existing doc, such as a README, when your change makes it wrong.
 
 # Project layout
 
