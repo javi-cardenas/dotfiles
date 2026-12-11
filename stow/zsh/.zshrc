@@ -38,7 +38,7 @@ export PATH="$PATH:$HOME/go/bin" # go install binaries
 alias ls="ls -la"
 alias reload="source ~/.zshrc"
 alias z="zed"
-alias loc="cloc . --vcs=git"
+alias loc="cloc . --vcs=git --quiet"
 
 alias boot="cd ~/Developer/javi-cardenas/bootdotdev"
 alias dotfiles="cd ~/Developer/javi-cardenas/dotfiles"
