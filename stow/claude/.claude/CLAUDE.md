@@ -19,3 +19,7 @@ Give each feature its own folder, holding everything that feature owns: componen
 - Code that two or more features use goes in a shared folder, such as `shared/` or `lib/`.
 - Files a framework needs at a fixed path, such as Next.js `app/` routes or `vite.config.ts`, stay at that path and import from the feature folder.
 - New code goes into the feature folder it belongs to, or a new one. Move existing code into feature folders only when the task asks for it.
+
+# Performance baseline
+
+Before you open a PR in a repo that builds a website or web app, run the `perf-baseline` skill and put its comparison in the PR body. This holds however the PR gets opened, by `gh`, a host tool, or another skill. When the repo has no `perf/baseline.json`, the skill creates one from the default branch first.
