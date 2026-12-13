@@ -37,3 +37,12 @@ Write an effect only when none of these can do the job, and name in your reply t
 # Performance baseline
 
 Before you open a PR in a repo that builds a website or web app, run the `performance-baseline` skill and put its comparison in the PR body. This holds however the PR gets opened, by `gh`, a host tool, or another skill. When the repo has no `performance/runs/baseline.json`, the skill creates one from the default branch first.
+
+# GitHub repos
+
+Every repo Javi owns deletes head branches automatically when a PR merges. GitHub has no account-wide default for this, so set it per repo with `gh repo edit --delete-branch-on-merge`:
+
+- Right after creating a repo, by `gh repo create` or any other route.
+- Before opening a PR in a repo where `gh repo view --json deleteBranchOnMerge` shows `false`.
+
+After a PR merges, whether you merged it or Javi says it merged, run the `branch-cleanup` skill.
